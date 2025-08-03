@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🏏 Cricket Simulator</h1>
+
+    <div class="innings-block">
+      <h2>Innings 1</h2>
+      <div id="innings1" class="innings">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+      </div>
+    </div>
+
+    <div class="innings-block">
+      <h2>Innings 2</h2>
+      <div id="innings2" class="innings">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+      </div>
+    </div>
+
+    <button onclick="calculateResult()">Show Result</button>
+    <div id="result"></div>
+
+    <a href="index.html" class="btn back">⬅️ Back to Home</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
